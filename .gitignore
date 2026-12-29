@@ -1,0 +1,40 @@
+# SnapHarness repository allowlist.
+# Only product code, the English README, LICENSE, final logo assets,
+# the agent skill, the docs folder, build config, and this file may
+# enter a push batch.
+# Everything else is local by default, including tests and audit files.
+*
+
+!/.gitignore
+!/README.md
+!/WHY.md
+!/LICENSE
+
+!/android/
+!/android/build.gradle
+!/android/settings.gradle
+!/android/app/
+!/android/app/build.gradle
+!/android/app/src/
+!/android/app/src/**
+
+!/sh_core/
+!/sh_core/*.py
+
+!/assets/
+!/assets/logo/
+!/assets/logo/**
+
+!/skills/
+!/skills/snapharness/
+!/skills/snapharness/SKILL.md
+
+!/docs/
+!/docs/*.md
+
+# Machine-local and generated files stay out even inside allowed trees.
+/android/local.properties
+/android/.gradle/
+/android/app/build/
+__pycache__/
+*.pyc
